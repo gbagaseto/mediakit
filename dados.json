@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-29T17:00:25.776638+00:00",
+  "atualizado_em": "2026-12-30T19:31:39.324390+00:00",
   "tiktok": {
-    "seguidores": 12176,
-    "curtidas": 467306,
+    "seguidores": 12175,
+    "curtidas": 467504,
     "total_videos": 306,
-    "views_destaques": 743483,
+    "views_destaques": 744083,
     "engajamento_destaques": 9.3,
     "videos": {
       "7693323143322160402": {
@@ -15,8 +15,8 @@
         "salvamentos": 202
       },
       "7693666868736969991": {
-        "views": 52400,
-        "curtidas": 6206,
+        "views": 52500,
+        "curtidas": 6207,
         "comentarios": 15,
         "compartilhamentos": 39,
         "salvamentos": 245
@@ -29,11 +29,11 @@
         "salvamentos": 295
       },
       "7656075670237269266": {
-        "views": 256300,
-        "curtidas": 8381,
+        "views": 256500,
+        "curtidas": 8383,
         "comentarios": 233,
         "compartilhamentos": 1342,
-        "salvamentos": 1406
+        "salvamentos": 1407
       },
       "7652132392320208146": {
         "views": 31700,
@@ -44,17 +44,17 @@
       },
       "7656496950321171730": {
         "views": 51500,
-        "curtidas": 5982,
+        "curtidas": 5984,
         "comentarios": 109,
         "compartilhamentos": 113,
         "salvamentos": 1347
       },
       "7652541887428988168": {
-        "views": 255700,
+        "views": 256000,
         "curtidas": 19400,
         "comentarios": 141,
         "compartilhamentos": 586,
-        "salvamentos": 4218
+        "salvamentos": 4222
       },
       "7626746995880774930": {
         "views": 9083,
@@ -71,27 +71,27 @@
         "salvamentos": 201
       }
     },
-    "atualizado_em": "2026-12-29T17:00:25.776638+00:00"
+    "atualizado_em": "2026-12-30T19:31:39.324390+00:00"
   },
   "instagram": {
-    "seguidores": 1827,
+    "seguidores": 1823,
     "total_posts": 69,
-    "alcance_28d": 16364,
-    "views_28d": 41364,
+    "alcance_28d": 14459,
+    "views_28d": 36002,
     "engajamento": 7.4,
     "posts": [
       {
         "link": "https://www.instagram.com/reel/Dgk7BQpxSQ7/",
-        "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/944889845_1470011871982832_1276230417150965659_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTYxNzkzNjYyOTgzNDgxMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=ygmlnPvnD3kQ7kNvwHUe-aO&_nc_oc=Adq9yu60SDOSsxO1L6I8XtsKeL9dLSM8eXilt7y3W2izkclG1OYkwyJdc-tqHxRrVkw&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=5GZCMFpbFI3gIjXrxA5wZQ&_nc_tpa=Q5bMBQKP17qGpVAXfx7yWo6fSIMa5ADSqP1fZ3nm4GDqHduX_Z0kmhRtayAL25NvbASoHI8A9fam6YkMJg&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQYr8dOcJR-KEBqTx15CMEs3YlHXcRhvCitggnbHho8mxQ&oe=6B39C1F3",
+        "imagem": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/944889845_1470011871982832_1276230417150965659_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTYxNzkzNjYyOTgzNDgxMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=l4q602itFigQ7kNvwF5Pb_R&_nc_oc=AdqUAKpntI0Ea7OtuS7gcsJlXUwOvBTGfG31D0Pd0LSpKhafPAf0WZ56dMkECmMaz2o&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=HRp_zrorOG-cMrFceAuBCQ&_nc_tpa=Q5bMBQKpUnNu4oREHj11bnlTnWG4aPrxyT-dFK7RnDaGyrUC9d0vgHadqSehKdBN0sPFiqWUnfO4XpzdhQ&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQZbr_ZJdLh53jmotUBIxHWfCWnPCiUYKz_0zJnY2eOk-w&oe=6B3B1373",
         "tipo": "VIDEO",
         "legenda": "grwm pro pilates com o conjunto aurea na cor areia da @evyra.core 🧑🏻‍🩰🤎 q cor li",
         "curtidas": 54,
         "comentarios": 11,
-        "views": 1649
+        "views": 1661
       },
       {
         "link": "https://www.instagram.com/reel/DgjIH3UxJne/",
-        "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/943523049_18134859823934047_5097582297343219697_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTExMjYxNTEyMTQ5MjQ0Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=TSfIGDNQv44Q7kNvwFlcTN8&_nc_oc=Adow_6BRSvTJA2G9CgG0nJa5p6nsie8f3EaoZme1JJOXhDvPrMnbP4tFS6J3VhfNcL4&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=5GZCMFpbFI3gIjXrxA5wZQ&_nc_tpa=Q5bMBQKsZCQ8S8r_ETRYm2uGirZizQQyN8OVz9_BRZDj039NQG_H1ww63Vj8kaqn5gqjHmX9R7wUeq5CFQ&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQZkT3pOnFgA2v2CK5kZtZIw6xO74m5xxg0-X1RpfkTWFQ&oe=6B39C929",
+        "imagem": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/943523049_18134859823934047_5097582297343219697_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTExMjYxNTEyMTQ5MjQ0Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=5G_QH1iGDBMQ7kNvwH1xoIr&_nc_oc=AdqHkPAfgslxNnQzHDr1W4k2U0JF0yD4mKxsmcwsPqc0ideRbt8SKlVkBm9M1xXYP9M&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=HRp_zrorOG-cMrFceAuBCQ&_nc_tpa=Q5bMBQKuJOS2f6Zn2lX3rxapxD9LI_5-odRu0yxOgQNGSHKDEXkkp9JoiOykbBQUv73Dp7vrWAEFm3MViw&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQZVDjDMo1x9LuuTS93mVx7JuuoIbCXtn-zbUIZEjVqi6g&oe=6B3B1AA9",
         "tipo": "VIDEO",
         "legenda": "pode ir contando cmg #fy #viral",
         "curtidas": 141,
@@ -100,42 +100,42 @@
       },
       {
         "link": "https://www.instagram.com/reel/DgiXgxAMHCi/",
-        "imagem": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/945692123_18134819827934047_2400112542857127537_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDg5ODgyMjA0MTY2MTYwMg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=lVHhC8YqRmQQ7kNvwGT_Tsl&_nc_oc=Adqg3tWqrZ2hty4W_X9tpRQTRiDcHIMRVSliPmDgxM6sVZjlMHJZn9XlJvnd9c3HaKc&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=5GZCMFpbFI3gIjXrxA5wZQ&_nc_tpa=Q5bMBQKjb-eD9iLgXz612ZIHwMIJEtDHDqUh2jx0aHZ7WxNbQ0_BtYSNSF3KxuaAao-aiFEhorMX7bOexg&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQYIZ64ANErW5Wl_ucCyodp2zDi_irlUwj87NCxKkEB4Zw&oe=6B39C2DE",
+        "imagem": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/945692123_18134819827934047_2400112542857127537_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDg5ODgyMjA0MTY2MTYwMg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=lVHhC8YqRmQQ7kNvwGzvN8S&_nc_oc=AdqowBa-hUS-HqpkpSgLolgPdOi97t0HWmtXSJdpf4U8LtbgN_8p56T76TNDLf5wWic&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=HRp_zrorOG-cMrFceAuBCQ&_nc_tpa=Q5bMBQI-ZFC_LgtXDxHyE97YWgZlkxNWRUy5IzhVbqf-CuUeyRWIlmSQ3mdhPOiLsip-F6yPWv_H2bRT4A&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQa8HwQ231bg-JkpIkjHGmsRSCaZG2f0ImxvwEPAWZX1Cg&oe=6B3B145E",
         "tipo": "VIDEO",
         "legenda": "summer mood ativadoooo ☀️ qual vcs levariam?? 1, 2, 3 ou 4… me contaaaa 🩷",
         "curtidas": 30,
         "comentarios": 4,
-        "views": 798
+        "views": 806
       },
       {
         "link": "https://www.instagram.com/p/DgczaJ9EX2t/",
-        "imagem": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/941797236_18134525221934047_4229063047486115490_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MzMzMjIzMTk2Njk5MjY3OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=IY7U4AIku_8Q7kNvwEIE5W9&_nc_oc=Adq8hF5CJ-XIeR0nOozxY1yRFY1ASfSWKtqxT7t-jYuWOpvrquhicSmWE-8WkvR_By4&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=5GZCMFpbFI3gIjXrxA5wZQ&_nc_tpa=Q5bMBQKmonKa-K8K_jeWLT8rhkAVMggZDRRha_YsYpQLLGgKzBF29-1OW3E5rd32kUKFTy_LiVDJLcKNwQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQZxFUDSWhSLDxKKwMDePaKXqC8YHBjcv4irlFfuSO_SxQ&oe=6B39C42E",
+        "imagem": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/941797236_18134525221934047_4229063047486115490_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MzMzMjIzMTk2Njk5MjY3OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=IY7U4AIku_8Q7kNvwH1AQzY&_nc_oc=Adr25wlbUXPXkA2lTfW_oCjaOdzpuicviVgpOmH09koFBGZaH2e_ZyiXNByWBptVuGs&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=HRp_zrorOG-cMrFceAuBCQ&_nc_tpa=Q5bMBQKDrZHjrtMw7112U-5BwGzu7PBBYSc6___fNdaEeQwzCoj0woMmhYoCiiy9Q9VUfxC5sO244LTo3w&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQbaVDiupVBKld2R0Teeuom4AwOtJiEbXkPSRok1jxEOTA&oe=6B3B15AE",
         "tipo": "CAROUSEL_ALBUM",
         "legenda": "cool girls não guardam segredos 🤫💜",
         "curtidas": 99,
         "comentarios": 8,
-        "views": 5252
+        "views": 5271
       },
       {
         "link": "https://www.instagram.com/reel/DgIZMw-xKcp/",
-        "imagem": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/926263794_18133456840934047_4105989407730846132_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNzU4Nzg5NDMyNjgzMDg4OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=dKdd5Xm6vbIQ7kNvwGmAl_Z&_nc_oc=AdojuKDjiNDMAEwelQDjv9_TOKOYnOrRV1hEt_4tWP9R6pYd-SxklmRz4sjWJvL8Q2o&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=5GZCMFpbFI3gIjXrxA5wZQ&_nc_tpa=Q5bMBQKgbN96DSrx_P6lbo_0DxFkGOWrkXM52KQ_hbNdl2s4JcF_HrJ0HdJRqioXOM1HTa23bqIzpXJtVA&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQYfaTNrMn-zCroM-aXbhbPN2BeBTVAOW3nDhkRRO-qIMw&oe=6B39B405",
+        "imagem": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/926263794_18133456840934047_4105989407730846132_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNzU4Nzg5NDMyNjgzMDg4OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=iT2Xfj5B1V0Q7kNvwEEU-8y&_nc_oc=Ado3KVL5W-keuo_S53MMZIyNPbgU5CBhpvkVAZizq-bFy9scGPxuxDjofbCs0V31wbY&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=HRp_zrorOG-cMrFceAuBCQ&_nc_tpa=Q5bMBQI_F8iDBJBfmUC7UYqK9kIqBq3cWQ2XNj8ETdjn6EE6hECdrqW3B-uPi7KRtRCNIgmmHNFJPjhQdw&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQYxAE2cj-7iXaM3hvZC_s8p1G4KfI5pWZj5wSGH4ekX6Q&oe=6B3B3DC5",
         "tipo": "VIDEO",
         "legenda": "quem quer participar da próxima? comenta aqui 🤍",
         "curtidas": 281,
         "comentarios": 35,
-        "views": 9722
+        "views": 9742
       },
       {
         "link": "https://www.instagram.com/reel/DfxXIW-hSY6/",
-        "imagem": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/907083812_18132129007934047_5921847351185814657_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMTEwNDg3MDk3MDEwNzQ1MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=ZJEJXyaoGDwQ7kNvwGk6Aak&_nc_oc=AdrhIUmq-jr8R2C8P4RLLQIAAMam6zSy2W8t2LG0N0kyQsahipC62nsW9uGq2K4Lzgg&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=5GZCMFpbFI3gIjXrxA5wZQ&_nc_tpa=Q5bMBQLKBPHKEmkQhc7n_jr7osgvuCN-ymrvaJLGOs5HsKqjYEHOW5l3fJWGKyXfoMVo5Ubxl9U3VxyT7w&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQaKWssX7ZE-rehukNTOIgi6L_DwAyvD-Rg6Xoung31ACg&oe=6B39C349",
+        "imagem": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/907083812_18132129007934047_5921847351185814657_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMTEwNDg3MDk3MDEwNzQ1MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=zc6zGOZHMP0Q7kNvwFNDO8m&_nc_oc=AdqtwJPGnwb5XTnfF1DS4cfwk7yeLvZBUjLS64DOVmINp7y2ADNYmI6RBtg8RbVhdy0&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=HRp_zrorOG-cMrFceAuBCQ&_nc_tpa=Q5bMBQKjkeaArPRd5smufU3g9-J3B6PllcpJPNwyGzF3K5owL8GL_C_1fjJj1AIbyAc0D9KdA61SjIYCUA&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQY5lmH7-SYGxWxxiAOjOYTB_C4kmlKpqzfYn6JK71KQcQ&oe=6B3B14C9",
         "tipo": "VIDEO",
         "legenda": "o cuidado que eu sempre tive comigo virou um projeto 🥹",
         "curtidas": 78,
         "comentarios": 31,
-        "views": 1560
+        "views": 1565
       }
     ],
-    "atualizado_em": "2026-12-29T17:00:25.776638+00:00"
+    "atualizado_em": "2026-12-30T19:31:39.324390+00:00"
   },
   "historico": [
     {
@@ -537,6 +537,11 @@
       "data": "2026-12-29",
       "tiktok": 12176,
       "instagram": 1827
+    },
+    {
+      "data": "2026-12-30",
+      "tiktok": 12175,
+      "instagram": 1823
     }
   ],
   "erros": []
